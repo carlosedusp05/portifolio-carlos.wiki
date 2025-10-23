@@ -1,5 +1,3 @@
-# Portifólio Carlos - Termo Abertura de Projetos (TAP)
-
 ## Controle de versões:
 |Versão   | Data       |  Autor         | Nota de Revisão                       |
 |:---     | :---       |  :---          |:---                                   |
